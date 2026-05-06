@@ -47,7 +47,7 @@
         </asp:Panel>
 
         <!-- BẢNG GIỎ HÀNG -->
-        <div id="pnCart" runat="server" class="row g-4">
+        <asp:Panel ID="pnCart" runat="server" CssClass="row g-4">
             <div class="col-lg-8">
                 <div class="glass-card p-4">
                     <div class="d-none d-md-flex text-muted fw-bold pb-3 mb-3 border-bottom">
@@ -113,6 +113,6 @@
                     </div>
                 </div>
             </div>
-        </div>
+        </asp:Panel>
     </div>
 </asp:Content>
